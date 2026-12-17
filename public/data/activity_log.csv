@@ -1,0 +1,401 @@
+activity_id,logged_at,employee,role,hourly_rate,tool,task,duration_min,frequency
+ACT-0001,2026-11-02 08:12:00,J. Petrov,Customer Success Manager,64,Email,FWD: RENEWAL REMINDER TO ACCOUNT ACCT-6406,13,daily
+ACT-0002,2026-11-02 08:48:00,H. Mbeki,Staff Accountant,52,Email,re: invoice #43427 payment status follow-up,12,daily
+ACT-0003,2026-11-02 08:48:00,F. Kowalski,Support Lead,54,Ticket,Tag  and assign inbound ticket #48443 to queue,6,daily
+ACT-0004,2026-11-02 09:34:00,M. Oyelaran,Executive Assistant,45,Calendar,Book conference room for all-hands 2026-11-05,19,weekly
+ACT-0005,2026-11-02 09:35:00,H. Mbeki,Staff Accountant,52,Email,invoice #45944 payment status follow-up,6,daily
+ACT-0006,2026-11-02 09:40:00,E. Haddad,Support Specialist,36,Ticket,PASSWORD RESET REQUEST #42932,7,daily
+ACT-0007,2026-11-02 10:33:00,D. Nguyen,Support Specialist,36,Ticket,Escalate shipping delay ticket #45079 to carrier,16,daily
+ACT-0008,2026-11-02 11:14:00,C. Ramirez,Account Executive,74,Calendar,Coordinate demo slot with prospect P-3136,9,daily
+ACT-0009,2026-11-02 11:20:00,B. Lindqvist,Account Executive,74,Calendar,coordinate demo slot with prospect p-3920,16,daily
+ACT-0010,2026-11-02 11:34:00,H. Mbeki,Staff Accountant,52,Email,re: re: invoice #48003 payment status follow-up,10,daily
+ACT-0011,2026-11-02 11:37:00,D. Nguyen,Support Specialist,36,Ticket,Password reset request #48123,8,daily
+ACT-0012,2026-11-02 11:56:00,B. Lindqvist,Account Executive,74,Calendar,Coordinate demo slot with prospect P-3437,14,daily
+ACT-0013,2026-11-02 12:06:00,F. Kowalski,Support Lead,54,Ticket,Refund approval routing ticket #46605,17,daily
+ACT-0014,2026-11-02 12:18:00,E. Haddad,Support Specialist,36,Ticket,escalate shipping delay ticket #48836 to carrier,12,daily
+ACT-0015,2026-11-02 12:29:00,N. Fischer,Operations Manager,70,Ticket,Escalate shipping delay ticket #45173 to carrier,15,daily
+ACT-0016,2026-11-02 12:38:00,F. Kowalski,Support Lead,54,Ticket,Bulk-close stale tickets batch 15,41,weekly
+ACT-0017,2026-11-02 12:43:00,G. Tanaka,Finance Analyst,58,Spreadsheet,Update commission tracker for rep R-120,33,weekly
+ACT-0018,2026-11-02 13:30:00,L. Brandt,Marketing Coordinator,42,Spreadsheet,Paste ad spend into marketing budget tracker 2026-11-04,49,weekly
+ACT-0019,2026-11-02 14:17:00,N. Fischer,Operations Manager,70,Spreadsheet,Inventory  count vs POS variance check store S-02,20,daily
+ACT-0020,2026-11-02 14:23:00,A. Okafor,Sales Ops Analyst,48,Spreadsheet,Update commission tracker for rep R-130,37,weekly
+ACT-0021,2026-11-02 14:54:00,N. Fischer,Operations Manager,70,Email,Fwd: Weekly KPI summary to leadership 2026-11-08,57,weekly
+ACT-0022,2026-11-02 14:57:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #48136,6,daily
+ACT-0023,2026-11-02 15:09:00,F. Kowalski,Support Lead,54,Ticket,Refund  approval routing ticket #47499,10,daily
+ACT-0024,2026-11-02 15:26:00,E. Haddad,Support Specialist,36,Ticket,PASSWORD  RESET REQUEST #44654,7,daily
+ACT-0025,2026-11-02 15:29:00,H. Mbeki,Staff Accountant,52,Spreadsheet,Reconcile payment processor payouts vs bank deposits batch 7080,43,daily
+ACT-0026,2026-11-02 15:51:00,L. Brandt,Marketing Coordinator,42,Spreadsheet,Paste ad spend into marketing budget tracker 2026-11-05,34,weekly
+ACT-0027,2026-11-02 15:58:00,D. Nguyen,Support Specialist,36,Ticket,Escalate shipping delay ticket #45084 to carrier,20,daily
+ACT-0028,2026-11-02 16:09:00,M. Oyelaran,Executive Assistant,45,Calendar,Reschedule interview loop candidate C-555,25,weekly
+ACT-0029,2026-11-02 16:12:00,D. Nguyen,Support Specialist,36,Ticket,Tag and assign inbound ticket #46205 to queue,5,daily
+ACT-0030,2026-11-02 16:13:00,G. Tanaka,Finance Analyst,58,Email,Invoice #42033 payment status follow-up,8,daily
+ACT-0031,2026-11-02 16:58:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #46328,6,daily
+ACT-0032,2026-11-02 17:17:00,H. Mbeki,Staff Accountant,52,Spreadsheet,Inventory count vs POS variance check store S-07,19,daily
+ACT-0033,2026-11-02 17:19:00,B. Lindqvist,Account Executive,74,Calendar,coordinate demo slot with prospect p-3688,16,daily
+ACT-0034,2026-11-02 17:40:00,L. Brandt,Marketing Coordinator,42,Spreadsheet,Paste ad spend into marketing budget tracker 2026-11-05,52,weekly
+ACT-0035,2026-11-03 08:00:00,H. Mbeki,Staff Accountant,52,Email,Request missing tax form from vendor V-2230,10,weekly
+ACT-0036,2026-11-03 08:23:00,H. Mbeki,Staff Accountant,52,Email,INVOICE #47622 PAYMENT STATUS FOLLOW-UP,11,daily
+ACT-0037,2026-11-03 08:26:00,F. Kowalski,Support Lead,54,Ticket,Bulk-close stale tickets batch 23,35,weekly
+ACT-0038,2026-11-03 08:58:00,J. Petrov,Customer Success Manager,64,Email,Send  onboarding checklist to new customer ACCT-9594,22,daily
+ACT-0039,2026-11-03 09:17:00,F. Kowalski,Support Lead,54,Ticket,Tag and assign inbound ticket #45418 to queue,3,daily
+ACT-0040,2026-11-03 09:42:00,I. Castellanos,Controller,96,Spreadsheet,rebuild month-end accrual schedule 2026-10 v3,147,monthly
+ACT-0041,2026-11-03 09:48:00,F. Kowalski,Support Lead,54,Spreadsheet,Board deck appendix table,49,ad_hoc
+ACT-0042,2026-11-03 09:49:00,M. Oyelaran,Executive Assistant,45,Calendar,Reschedule interview loop candidate C-518,15,weekly
+ACT-0043,2026-11-03 10:08:00,J. Petrov,Customer Success Manager,64,Email,Renewal reminder to account ACCT-4898,10,daily
+ACT-0044,2026-11-03 10:12:00,E. Haddad,Support Specialist,36,Ticket,PASSWORD RESET REQUEST #48953,5,daily
+ACT-0045,2026-11-03 10:16:00,F. Kowalski,Support Lead,54,Calendar,Coordinate office move walkthrough,69,ad_hoc
+ACT-0046,2026-11-03 10:24:00,H. Mbeki,Staff Accountant,52,Email,Re: Invoice #41608 payment status follow-up,12,daily
+ACT-0047,2026-11-03 10:43:00,D. Nguyen,Support Specialist,36,Ticket,Tag and assign inbound ticket #42115 to queue,5,daily
+ACT-0048,2026-11-03 10:57:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #45875,6,daily
+ACT-0049,2026-11-03 11:05:00,H. Mbeki,Staff Accountant,52,Spreadsheet,Inventory count vs POS variance check store S-10,21,daily
+ACT-0050,2026-11-03 11:26:00,F. Kowalski,Support Lead,54,Ticket,Refund  approval routing ticket #43122,15,daily
+ACT-0051,2026-11-03 11:59:00,G. Tanaka,Finance Analyst,58,Ticket,Refund approval routing ticket #42698,17,daily
+ACT-0052,2026-11-03 12:11:00,B. Lindqvist,Account Executive,74,Calendar,Coordinate demo slot with prospect P-3503,16,daily
+ACT-0053,2026-11-03 12:22:00,G. Tanaka,Finance Analyst,58,Spreadsheet,reconcile payment processor payouts vs bank deposits batch 7052,42,daily
+ACT-0054,2026-11-03 12:32:00,H. Mbeki,Staff Accountant,52,Email,Fwd: Invoice #46616 payment status follow-up,10,daily
+ACT-0055,2026-11-03 12:45:00,J. Petrov,Customer Success Manager,64,Email,RE: Renewal reminder to account ACCT-7050,11,daily
+ACT-0056,2026-11-03 12:46:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #45903,8,daily
+ACT-0057,2026-11-03 12:48:00,E. Haddad,Support Specialist,36,Ticket,Escalate shipping delay ticket #43405 to carrier,24,daily
+ACT-0058,2026-11-03 12:57:00,G. Tanaka,Finance Analyst,58,Spreadsheet,Reconcile payment processor payouts vs bank deposits batch 7071,43,daily
+ACT-0059,2026-11-03 13:06:00,H. Mbeki,Staff Accountant,52,Email,Invoice #46585 payment status follow-up,8,daily
+ACT-0060,2026-11-03 13:09:00,A. Okafor,Sales Ops Analyst,48,Spreadsheet,Update commission tracker for rep R-129,24,weekly
+ACT-0061,2026-11-03 13:19:00,H. Mbeki,Staff Accountant,52,Email,Request  missing tax form from vendor V-2505,14,weekly
+ACT-0062,2026-11-03 13:38:00,B. Lindqvist,Account Executive,74,Calendar,Coordinate demo slot with prospect P-3479,14,daily
+ACT-0063,2026-11-03 13:49:00,N. Fischer,Operations Manager,70,Calendar,Book conference room for all-hands 2026-11-05,25,weekly
+ACT-0064,2026-11-03 14:04:00,H. Mbeki,Staff Accountant,52,Spreadsheet,Reconcile payment processor payouts vs bank deposits batch 7089,35,daily
+ACT-0065,2026-11-03 14:11:00,N. Fischer,Operations Manager,70,Spreadsheet,Inventory count vs POS variance check store S-10,18,daily
+ACT-0066,2026-11-03 14:11:00,J. Petrov,Customer Success Manager,64,Email,Renewal reminder to account ACCT-8938,12,daily
+ACT-0067,2026-11-03 14:26:00,E. Haddad,Support Specialist,36,Ticket,Tag and assign inbound ticket #45932 to queue,3,daily
+ACT-0068,2026-11-03 14:30:00,G. Tanaka,Finance Analyst,58,Email,fwd: invoice #48279 payment status follow-up,7,daily
+ACT-0069,2026-11-03 14:52:00,C. Ramirez,Account Executive,74,Calendar,Coordinate  demo slot with prospect P-3278,9,daily
+ACT-0070,2026-11-03 14:55:00,E. Haddad,Support Specialist,36,Ticket,ESCALATE SHIPPING DELAY TICKET #44507 TO CARRIER,20,daily
+ACT-0071,2026-11-03 14:57:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #43140,5,daily
+ACT-0072,2026-11-03 15:17:00,N. Fischer,Operations Manager,70,Spreadsheet,Inventory  count vs POS variance check store S-09,24,daily
+ACT-0073,2026-11-03 15:21:00,F. Kowalski,Support Lead,54,Ticket,Bulk-close stale tickets batch 19,37,weekly
+ACT-0074,2026-11-03 15:42:00,E. Haddad,Support Specialist,36,Ticket,tag and assign inbound ticket #41698 to queue,3,daily
+ACT-0075,2026-11-03 15:49:00,A. Okafor,Sales Ops Analyst,48,Spreadsheet,Update commission tracker for rep R-103,31,weekly
+ACT-0076,2026-11-03 16:19:00,J. Petrov,Customer Success Manager,64,Email,Renewal  reminder to account ACCT-2700,13,daily
+ACT-0077,2026-11-03 16:19:00,K. Sharma,Customer Success Manager,64,Email,FWD: RENEWAL REMINDER TO ACCOUNT ACCT-6516,12,daily
+ACT-0078,2026-11-03 16:24:00,D. Nguyen,Support Specialist,36,Ticket,Escalate shipping delay ticket #44978 to carrier,22,daily
+ACT-0079,2026-11-03 16:26:00,B. Lindqvist,Account Executive,74,Calendar,Coordinate demo slot with prospect P-3648,13,daily
+ACT-0080,2026-11-03 17:27:00,L. Brandt,Marketing Coordinator,42,Spreadsheet,Paste ad spend into marketing budget tracker 2026-11-09,33,weekly
+ACT-0081,2026-11-03 17:51:00,E. Haddad,Support Specialist,36,Ticket,TAG  AND ASSIGN INBOUND TICKET #48139 TO QUEUE,5,daily
+ACT-0082,2026-11-03 17:57:00,C. Ramirez,Account Executive,74,Calendar,Coordinate demo slot with prospect P-3375,12,daily
+ACT-0083,2026-11-04 08:09:00,H. Mbeki,Staff Accountant,52,Email,Re: Re: Invoice #43204 payment status follow-up,11,daily
+ACT-0084,2026-11-04 08:18:00,D. Nguyen,Support Specialist,36,Ticket,Password reset request #44179,8,daily
+ACT-0085,2026-11-04 08:18:00,E. Haddad,Support Specialist,36,Ticket,Escalate shipping delay ticket #48796 to carrier,22,daily
+ACT-0086,2026-11-04 08:23:00,F. Kowalski,Support Lead,54,Ticket,Refund approval routing ticket #44109,13,daily
+ACT-0087,2026-11-04 08:25:00,F. Kowalski,Support Lead,54,Ticket,Tag and assign inbound ticket #42594 to queue,5,daily
+ACT-0088,2026-11-04 08:27:00,J. Petrov,Customer Success Manager,64,Email,RE: RENEWAL REMINDER TO ACCOUNT ACCT-8190,9,daily
+ACT-0089,2026-11-04 08:50:00,H. Mbeki,Staff Accountant,52,Spreadsheet,Reconcile payment processor payouts vs bank deposits batch 7083,36,daily
+ACT-0090,2026-11-04 09:01:00,M. Oyelaran,Executive Assistant,45,Calendar,Reschedule interview loop candidate C-557,26,weekly
+ACT-0091,2026-11-04 09:36:00,M. Oyelaran,Executive Assistant,45,Email,Negotiate renewal terms with SaaS vendor,42,ad_hoc
+ACT-0092,2026-11-04 09:47:00,B. Lindqvist,Account Executive,74,Email,Draft response to partner contract redlines,65,ad_hoc
+ACT-0093,2026-11-04 10:08:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #42666,9,daily
+ACT-0094,2026-11-04 10:28:00,J. Petrov,Customer Success Manager,64,Calendar,Schedule  QBR with account ACCT-5571,21,weekly
+ACT-0095,2026-11-04 10:47:00,G. Tanaka,Finance Analyst,58,Email,Re:  Invoice #46051 payment status follow-up,11,daily
+ACT-0096,2026-11-04 10:49:00,G. Tanaka,Finance Analyst,58,Email,Re: Re: Invoice #45328 payment status follow-up,8,daily
+ACT-0097,2026-11-04 11:01:00,F. Kowalski,Support Lead,54,Ticket,Tag and assign inbound ticket #45913 to queue,6,daily
+ACT-0098,2026-11-04 11:21:00,C. Ramirez,Account Executive,74,Email,Thank-you note to conference organizers,68,ad_hoc
+ACT-0099,2026-11-04 11:34:00,J. Petrov,Customer Success Manager,64,Calendar,Schedule QBR with account ACCT-5511,14,weekly
+ACT-0100,2026-11-04 11:36:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #42821,6,daily
+ACT-0101,2026-11-04 11:56:00,H. Mbeki,Staff Accountant,52,Email,Invoice #46224 payment status follow-up,7,daily
+ACT-0102,2026-11-04 12:11:00,E. Haddad,Support Specialist,36,Ticket,Tag and assign inbound ticket #41356 to queue,4,daily
+ACT-0103,2026-11-04 12:19:00,H. Mbeki,Staff Accountant,52,Email,RE: Invoice #46442 payment status follow-up,8,daily
+ACT-0104,2026-11-04 12:29:00,D. Nguyen,Support Specialist,36,Ticket,Password reset request #47578,7,daily
+ACT-0105,2026-11-04 12:30:00,J. Petrov,Customer Success Manager,64,Email,Renewal  reminder to account ACCT-3500,15,daily
+ACT-0106,2026-11-04 12:31:00,G. Tanaka,Finance Analyst,58,Email,Invoice #44282 payment status follow-up,11,daily
+ACT-0107,2026-11-04 12:34:00,G. Tanaka,Finance Analyst,58,Ticket,Refund approval routing ticket #47339,14,daily
+ACT-0108,2026-11-04 12:50:00,K. Sharma,Customer Success Manager,64,Ticket,Vendor security questionnaire,90,ad_hoc
+ACT-0109,2026-11-04 12:59:00,F. Kowalski,Support Lead,54,Ticket,Refund approval routing ticket #46616,16,daily
+ACT-0110,2026-11-04 13:05:00,D. Nguyen,Support Specialist,36,Ticket,PASSWORD RESET REQUEST #45867,8,daily
+ACT-0111,2026-11-04 13:27:00,E. Haddad,Support Specialist,36,Ticket,Tag and assign inbound ticket #43940 to queue,5,daily
+ACT-0112,2026-11-04 13:32:00,F. Kowalski,Support Lead,54,Ticket,Bulk-close stale tickets batch 11,39,weekly
+ACT-0113,2026-11-04 13:41:00,D. Nguyen,Support Specialist,36,Ticket,Tag  and assign inbound ticket #46296 to queue,3,daily
+ACT-0114,2026-11-04 14:02:00,K. Sharma,Customer Success Manager,64,Email,Fwd: Renewal reminder to account ACCT-4107,10,daily
+ACT-0115,2026-11-04 14:12:00,C. Ramirez,Account Executive,74,Email,Send onboarding checklist to new customer ACCT-6695,17,daily
+ACT-0116,2026-11-04 14:15:00,B. Lindqvist,Account Executive,74,Calendar,Coordinate demo slot with prospect P-3783,12,daily
+ACT-0117,2026-11-04 14:18:00,E. Haddad,Support Specialist,36,Ticket,Tag and assign inbound ticket #47441 to queue,6,daily
+ACT-0118,2026-11-04 14:19:00,I. Castellanos,Controller,96,Spreadsheet,Rebuild month-end accrual schedule 2026-11 v1,108,monthly
+ACT-0119,2026-11-04 14:20:00,A. Okafor,Sales Ops Analyst,48,Spreadsheet,Update  commission tracker for rep R-118,39,weekly
+ACT-0120,2026-11-04 14:21:00,G. Tanaka,Finance Analyst,58,Email,INVOICE  #46707 PAYMENT STATUS FOLLOW-UP,6,daily
+ACT-0121,2026-11-04 14:25:00,I. Castellanos,Controller,96,Spreadsheet,Model pricing scenarios for enterprise tier,33,ad_hoc
+ACT-0122,2026-11-04 14:34:00,J. Petrov,Customer Success Manager,64,Email,Fwd: Renewal reminder to account ACCT-2679,13,daily
+ACT-0123,2026-11-04 14:41:00,G. Tanaka,Finance Analyst,58,Email,Invoice #48029 payment status follow-up,11,daily
+ACT-0124,2026-11-04 15:00:00,M. Oyelaran,Executive Assistant,45,Calendar,Reschedule interview loop candidate C-569,21,weekly
+ACT-0125,2026-11-04 15:04:00,H. Mbeki,Staff Accountant,52,Email,Re: Re: Request missing tax form from vendor V-2602,16,weekly
+ACT-0126,2026-11-04 15:06:00,H. Mbeki,Staff Accountant,52,Email,Request missing tax form from vendor V-2944,12,weekly
+ACT-0127,2026-11-04 15:19:00,J. Petrov,Customer Success Manager,64,Calendar,Arrange travel for customer summit,66,ad_hoc
+ACT-0128,2026-11-04 15:21:00,D. Nguyen,Support Specialist,36,Ticket,Tag  and assign inbound ticket #42591 to queue,6,daily
+ACT-0129,2026-11-04 15:31:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #43392,6,daily
+ACT-0130,2026-11-04 15:46:00,C. Ramirez,Account Executive,74,Calendar,Coordinate demo slot with prospect P-3712,14,daily
+ACT-0131,2026-11-04 16:01:00,A. Okafor,Sales Ops Analyst,48,Spreadsheet,Copy CRM export into weekly pipeline sheet (wk 45),52,weekly
+ACT-0132,2026-11-04 16:45:00,G. Tanaka,Finance Analyst,58,Email,Invoice #46999 payment status follow-up,10,daily
+ACT-0133,2026-11-04 16:57:00,K. Sharma,Customer Success Manager,64,Email,RENEWAL REMINDER TO ACCOUNT ACCT-5221,12,daily
+ACT-0134,2026-11-04 16:57:00,D. Nguyen,Support Specialist,36,Ticket,Tag and assign inbound ticket #47410 to queue,5,daily
+ACT-0135,2026-11-04 17:02:00,D. Nguyen,Support Specialist,36,Ticket,tag and assign inbound ticket #47618 to queue,6,daily
+ACT-0136,2026-11-04 17:40:00,D. Nguyen,Support Specialist,36,Ticket,TAG  AND ASSIGN INBOUND TICKET #47639 TO QUEUE,3,daily
+ACT-0137,2026-11-05 08:13:00,D. Nguyen,Support Specialist,36,Ticket,Password reset request #45558,5,daily
+ACT-0138,2026-11-05 08:14:00,H. Mbeki,Staff Accountant,52,Spreadsheet,Reconcile payment processor payouts vs bank deposits batch 7040,33,daily
+ACT-0139,2026-11-05 08:21:00,F. Kowalski,Support Lead,54,Ticket,REFUND  APPROVAL ROUTING TICKET #41860,15,daily
+ACT-0140,2026-11-05 08:49:00,F. Kowalski,Support Lead,54,Ticket,Tag  and assign inbound ticket #44460 to queue,5,daily
+ACT-0141,2026-11-05 09:01:00,D. Nguyen,Support Specialist,36,Ticket,Tag and assign inbound ticket #42052 to queue,3,daily
+ACT-0142,2026-11-05 09:07:00,E. Haddad,Support Specialist,36,Ticket,TAG  AND ASSIGN INBOUND TICKET #46627 TO QUEUE,4,daily
+ACT-0143,2026-11-05 09:09:00,E. Haddad,Support Specialist,36,Ticket,PASSWORD RESET REQUEST #48754,8,daily
+ACT-0144,2026-11-05 09:23:00,L. Brandt,Marketing Coordinator,42,Spreadsheet,Paste ad spend into marketing budget tracker 2026-11-12,41,weekly
+ACT-0145,2026-11-05 09:26:00,D. Nguyen,Support Specialist,36,Ticket,Tag and assign inbound ticket #46597 to queue,6,daily
+ACT-0146,2026-11-05 09:38:00,H. Mbeki,Staff Accountant,52,Spreadsheet,Reconcile payment processor payouts vs bank deposits batch 7024,44,daily
+ACT-0147,2026-11-05 09:42:00,N. Fischer,Operations Manager,70,Spreadsheet,INVENTORY COUNT VS POS VARIANCE CHECK STORE S-11,28,daily
+ACT-0148,2026-11-05 09:53:00,F. Kowalski,Support Lead,54,Calendar,Organize team volunteer afternoon,107,ad_hoc
+ACT-0149,2026-11-05 10:26:00,E. Haddad,Support Specialist,36,Ticket,Review accessibility complaint,110,ad_hoc
+ACT-0150,2026-11-05 10:48:00,J. Petrov,Customer Success Manager,64,Calendar,Schedule QBR with account ACCT-7947,18,weekly
+ACT-0151,2026-11-05 11:08:00,K. Sharma,Customer Success Manager,64,Email,Send onboarding checklist to new customer ACCT-5818,12,daily
+ACT-0152,2026-11-05 11:33:00,H. Mbeki,Staff Accountant,52,Spreadsheet,Inventory count vs POS variance check store S-12,19,daily
+ACT-0153,2026-11-05 11:53:00,N. Fischer,Operations Manager,70,Ticket,Escalate  shipping delay ticket #43663 to carrier,22,daily
+ACT-0154,2026-11-05 12:19:00,E. Haddad,Support Specialist,36,Ticket,Tag and assign inbound ticket #43424 to queue,3,daily
+ACT-0155,2026-11-05 12:22:00,J. Petrov,Customer Success Manager,64,Email,Fwd: Renewal reminder to account ACCT-4813,9,daily
+ACT-0156,2026-11-05 12:40:00,G. Tanaka,Finance Analyst,58,Spreadsheet,Reconcile payment processor payouts vs bank deposits batch 7020,33,daily
+ACT-0157,2026-11-05 12:41:00,A. Okafor,Sales Ops Analyst,48,Spreadsheet,COPY CRM EXPORT INTO WEEKLY PIPELINE SHEET (WK 45),85,weekly
+ACT-0158,2026-11-05 12:49:00,G. Tanaka,Finance Analyst,58,Email,Invoice #46882 payment status follow-up,9,daily
+ACT-0159,2026-11-05 12:59:00,G. Tanaka,Finance Analyst,58,Spreadsheet,Reconcile payment processor payouts vs bank deposits batch 7018,38,daily
+ACT-0160,2026-11-05 13:15:00,N. Fischer,Operations Manager,70,Email,Fwd: Weekly KPI summary to leadership 2026-11-09,42,weekly
+ACT-0161,2026-11-05 13:33:00,E. Haddad,Support Specialist,36,Ticket,Tag and assign inbound ticket #48881 to queue,6,daily
+ACT-0162,2026-11-05 13:58:00,F. Kowalski,Support Lead,54,Ticket,Tag and assign inbound ticket #43812 to queue,6,daily
+ACT-0163,2026-11-05 14:46:00,G. Tanaka,Finance Analyst,58,Ticket,Refund approval routing ticket #42339,18,daily
+ACT-0164,2026-11-05 14:50:00,H. Mbeki,Staff Accountant,52,Spreadsheet,Reconcile payment processor payouts vs bank deposits batch 7093,36,daily
+ACT-0165,2026-11-05 15:06:00,C. Ramirez,Account Executive,74,Calendar,Coordinate demo slot with prospect P-3374,12,daily
+ACT-0166,2026-11-05 15:08:00,H. Mbeki,Staff Accountant,52,Email,request missing tax form from vendor v-2357,12,weekly
+ACT-0167,2026-11-05 15:33:00,B. Lindqvist,Account Executive,74,Calendar,Coordinate demo slot with prospect P-3618,16,daily
+ACT-0168,2026-11-05 16:06:00,F. Kowalski,Support Lead,54,Ticket,Tag and assign inbound ticket #43907 to queue,3,daily
+ACT-0169,2026-11-05 16:23:00,G. Tanaka,Finance Analyst,58,Spreadsheet,Reconcile payment processor payouts vs bank deposits batch 7091,42,daily
+ACT-0170,2026-11-05 16:25:00,N. Fischer,Operations Manager,70,Ticket,Escalate shipping delay ticket #47668 to carrier,20,daily
+ACT-0171,2026-11-05 16:50:00,N. Fischer,Operations Manager,70,Spreadsheet,Inventory count vs POS variance check store S-07,19,daily
+ACT-0172,2026-11-05 17:18:00,B. Lindqvist,Account Executive,74,Calendar,Coordinate demo slot with prospect P-3852,14,daily
+ACT-0173,2026-11-05 17:25:00,E. Haddad,Support Specialist,36,Ticket,Tag and assign inbound ticket #43052 to queue,3,daily
+ACT-0174,2026-11-05 17:38:00,G. Tanaka,Finance Analyst,58,Email,Fwd: Invoice #48950 payment status follow-up,6,daily
+ACT-0175,2026-11-05 17:40:00,H. Mbeki,Staff Accountant,52,Email,re: re: request missing tax form from vendor v-2779,15,weekly
+ACT-0176,2026-11-06 08:15:00,H. Mbeki,Staff Accountant,52,Email,Re: Re: Invoice #43641 payment status follow-up,10,daily
+ACT-0177,2026-11-06 08:52:00,F. Kowalski,Support Lead,54,Ticket,Tag and assign inbound ticket #44273 to queue,6,daily
+ACT-0178,2026-11-06 09:11:00,D. Nguyen,Support Specialist,36,Ticket,Password reset request #45436,5,daily
+ACT-0179,2026-11-06 09:21:00,E. Haddad,Support Specialist,36,Ticket,Tag and assign inbound ticket #46719 to queue,6,daily
+ACT-0180,2026-11-06 09:29:00,E. Haddad,Support Specialist,36,Ticket,escalate  shipping delay ticket #43426 to carrier,17,daily
+ACT-0181,2026-11-06 09:38:00,K. Sharma,Customer Success Manager,64,Email,Answer auditor question about lease terms,45,ad_hoc
+ACT-0182,2026-11-06 10:01:00,E. Haddad,Support Specialist,36,Ticket,Tag and assign inbound ticket #45466 to queue,3,daily
+ACT-0183,2026-11-06 10:08:00,D. Nguyen,Support Specialist,36,Ticket,Tag and assign inbound ticket #41984 to queue,3,daily
+ACT-0184,2026-11-06 10:25:00,J. Petrov,Customer Success Manager,64,Email,Re: Send onboarding checklist to new customer ACCT-7649,12,daily
+ACT-0185,2026-11-06 10:26:00,F. Kowalski,Support Lead,54,Ticket,TAG AND ASSIGN INBOUND TICKET #47475 TO QUEUE,4,daily
+ACT-0186,2026-11-06 10:47:00,G. Tanaka,Finance Analyst,58,Email,Invoice #46729 payment status follow-up,6,daily
+ACT-0187,2026-11-06 11:07:00,J. Petrov,Customer Success Manager,64,Email,Re: Renewal reminder to account ACCT-5152,9,daily
+ACT-0188,2026-11-06 11:28:00,E. Haddad,Support Specialist,36,Ticket,Tag and assign inbound ticket #48385 to queue,5,daily
+ACT-0189,2026-11-06 12:06:00,M. Oyelaran,Executive Assistant,45,Calendar,Reschedule interview loop candidate C-596,25,weekly
+ACT-0190,2026-11-06 12:46:00,H. Mbeki,Staff Accountant,52,Email,Request missing tax form from vendor V-2265,13,weekly
+ACT-0191,2026-11-06 12:55:00,J. Petrov,Customer Success Manager,64,Email,RENEWAL REMINDER TO ACCOUNT ACCT-6541,10,daily
+ACT-0192,2026-11-06 12:59:00,L. Brandt,Marketing Coordinator,42,Spreadsheet,PASTE AD SPEND INTO MARKETING BUDGET TRACKER 2026-11-05,31,weekly
+ACT-0193,2026-11-06 13:05:00,K. Sharma,Customer Success Manager,64,Calendar,Schedule QBR with account ACCT-2113,21,weekly
+ACT-0194,2026-11-06 13:23:00,C. Ramirez,Account Executive,74,Email,Send onboarding checklist to new customer ACCT-6064,22,daily
+ACT-0195,2026-11-06 13:32:00,L. Brandt,Marketing Coordinator,42,Spreadsheet,Paste ad spend into marketing budget tracker 2026-11-04,41,weekly
+ACT-0196,2026-11-06 14:23:00,C. Ramirez,Account Executive,74,Email,Re: Send onboarding checklist to new customer ACCT-2822,20,daily
+ACT-0197,2026-11-06 14:24:00,N. Fischer,Operations Manager,70,Spreadsheet,Inventory count vs POS variance check store S-01,19,daily
+ACT-0198,2026-11-06 14:27:00,M. Oyelaran,Executive Assistant,45,Calendar,RESCHEDULE INTERVIEW LOOP CANDIDATE C-552,24,weekly
+ACT-0199,2026-11-06 14:47:00,H. Mbeki,Staff Accountant,52,Email,INVOICE #44312 PAYMENT STATUS FOLLOW-UP,12,daily
+ACT-0200,2026-11-06 15:08:00,E. Haddad,Support Specialist,36,Ticket,Tag and assign inbound ticket #41653 to queue,4,daily
+ACT-0201,2026-11-06 15:13:00,D. Nguyen,Support Specialist,36,Ticket,password reset request #46829,8,daily
+ACT-0202,2026-11-06 15:19:00,B. Lindqvist,Account Executive,74,Email,Re:  Send onboarding checklist to new customer ACCT-3913,19,daily
+ACT-0203,2026-11-06 15:47:00,F. Kowalski,Support Lead,54,Ticket,Tag and assign inbound ticket #46458 to queue,4,daily
+ACT-0204,2026-11-06 15:50:00,H. Mbeki,Staff Accountant,52,Email,Re: Invoice #46765 payment status follow-up,8,daily
+ACT-0205,2026-11-06 15:57:00,J. Petrov,Customer Success Manager,64,Calendar,Schedule QBR with account ACCT-5647,22,weekly
+ACT-0206,2026-11-06 16:02:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #44157,8,daily
+ACT-0207,2026-11-06 16:04:00,K. Sharma,Customer Success Manager,64,Calendar,Schedule QBR with account ACCT-3659,16,weekly
+ACT-0208,2026-11-06 17:21:00,A. Okafor,Sales Ops Analyst,48,Spreadsheet,Update commission tracker for rep R-107,25,weekly
+ACT-0209,2026-11-09 08:05:00,N. Fischer,Operations Manager,70,Ticket,Escalate shipping delay ticket #44655 to carrier,23,daily
+ACT-0210,2026-11-09 08:10:00,B. Lindqvist,Account Executive,74,Email,Re: Re: Send onboarding checklist to new customer ACCT-6648,21,daily
+ACT-0211,2026-11-09 08:12:00,N. Fischer,Operations Manager,70,Ticket,Escalate shipping delay ticket #48959 to carrier,22,daily
+ACT-0212,2026-11-09 08:21:00,D. Nguyen,Support Specialist,36,Ticket,Password reset request #47818,6,daily
+ACT-0213,2026-11-09 08:32:00,F. Kowalski,Support Lead,54,Ticket,tag and assign inbound ticket #46062 to queue,6,daily
+ACT-0214,2026-11-09 09:06:00,G. Tanaka,Finance Analyst,58,Email,Fwd: Invoice #41772 payment status follow-up,7,daily
+ACT-0215,2026-11-09 09:25:00,M. Oyelaran,Executive Assistant,45,Calendar,Reschedule interview loop candidate C-583,19,weekly
+ACT-0216,2026-11-09 09:40:00,C. Ramirez,Account Executive,74,Calendar,Coordinate  demo slot with prospect P-3140,11,daily
+ACT-0217,2026-11-09 10:31:00,J. Petrov,Customer Success Manager,64,Email,Re: Re: Renewal reminder to account ACCT-4237,14,daily
+ACT-0218,2026-11-09 10:55:00,K. Sharma,Customer Success Manager,64,Email,Re: Send onboarding checklist to new customer ACCT-4807,22,daily
+ACT-0219,2026-11-09 10:56:00,B. Lindqvist,Account Executive,74,Calendar,Coordinate demo slot with prospect P-3943,12,daily
+ACT-0220,2026-11-09 11:01:00,A. Okafor,Sales Ops Analyst,48,Spreadsheet,COPY CRM EXPORT INTO WEEKLY PIPELINE SHEET (WK 46),61,weekly
+ACT-0221,2026-11-09 11:02:00,H. Mbeki,Staff Accountant,52,Email,re: re: invoice #46389 payment status follow-up,12,daily
+ACT-0222,2026-11-09 11:02:00,F. Kowalski,Support Lead,54,Ticket,Tag and assign inbound ticket #47294 to queue,6,daily
+ACT-0223,2026-11-09 11:04:00,N. Fischer,Operations Manager,70,Ticket,ESCALATE SHIPPING DELAY TICKET #44070 TO CARRIER,15,daily
+ACT-0224,2026-11-09 11:09:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #43885,7,daily
+ACT-0225,2026-11-09 11:14:00,H. Mbeki,Staff Accountant,52,Spreadsheet,RECONCILE  PAYMENT PROCESSOR PAYOUTS VS BANK DEPOSITS BATCH 7065,42,daily
+ACT-0226,2026-11-09 11:15:00,G. Tanaka,Finance Analyst,58,Spreadsheet,Reconcile payment processor payouts vs bank deposits batch 7019,41,daily
+ACT-0227,2026-11-09 11:32:00,G. Tanaka,Finance Analyst,58,Ticket,Refund approval routing ticket #45357,10,daily
+ACT-0228,2026-11-09 11:46:00,D. Nguyen,Support Specialist,36,Ticket,Tag and assign inbound ticket #45632 to queue,4,daily
+ACT-0229,2026-11-09 12:15:00,F. Kowalski,Support Lead,54,Ticket,Tag and assign inbound ticket #41835 to queue,4,daily
+ACT-0230,2026-11-09 12:26:00,J. Petrov,Customer Success Manager,64,Calendar,Schedule QBR with account ACCT-5734,17,weekly
+ACT-0231,2026-11-09 12:30:00,G. Tanaka,Finance Analyst,58,Email,invoice #42400 payment status follow-up,6,daily
+ACT-0232,2026-11-09 12:41:00,G. Tanaka,Finance Analyst,58,Ticket,Refund approval routing ticket #44440,15,daily
+ACT-0233,2026-11-09 12:46:00,G. Tanaka,Finance Analyst,58,Email,Invoice #42561 payment status follow-up,10,daily
+ACT-0234,2026-11-09 13:01:00,E. Haddad,Support Specialist,36,Ticket,PASSWORD RESET REQUEST #48236,5,daily
+ACT-0235,2026-11-09 13:03:00,J. Petrov,Customer Success Manager,64,Email,re: renewal reminder to account acct-1314,13,daily
+ACT-0236,2026-11-09 13:04:00,G. Tanaka,Finance Analyst,58,Spreadsheet,Rebuild month-end accrual schedule 2026-10 v4,113,monthly
+ACT-0237,2026-11-09 13:05:00,J. Petrov,Customer Success Manager,64,Email,renewal reminder to account acct-6839,11,daily
+ACT-0238,2026-11-09 13:20:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #41664,6,daily
+ACT-0239,2026-11-09 13:22:00,H. Mbeki,Staff Accountant,52,Email,Fwd: Invoice #47892 payment status follow-up,6,daily
+ACT-0240,2026-11-09 13:35:00,F. Kowalski,Support Lead,54,Ticket,tag and assign inbound ticket #44155 to queue,5,daily
+ACT-0241,2026-11-09 13:38:00,G. Tanaka,Finance Analyst,58,Ticket,REFUND APPROVAL ROUTING TICKET #45763,13,daily
+ACT-0242,2026-11-09 13:40:00,N. Fischer,Operations Manager,70,Spreadsheet,Inventory count vs POS variance check store S-09,20,daily
+ACT-0243,2026-11-09 13:45:00,C. Ramirez,Account Executive,74,Ticket,Data export request from enterprise customer,108,ad_hoc
+ACT-0244,2026-11-09 13:46:00,K. Sharma,Customer Success Manager,64,Email,Fwd: Renewal reminder to account ACCT-6023,14,daily
+ACT-0245,2026-11-09 13:50:00,D. Nguyen,Support Specialist,36,Ticket,PASSWORD RESET REQUEST #44599,9,daily
+ACT-0246,2026-11-09 13:55:00,E. Haddad,Support Specialist,36,Ticket,Password  reset request #42109,6,daily
+ACT-0247,2026-11-09 13:59:00,G. Tanaka,Finance Analyst,58,Ticket,Refund  approval routing ticket #41542,18,daily
+ACT-0248,2026-11-09 14:00:00,H. Mbeki,Staff Accountant,52,Email,RE: REQUEST MISSING TAX FORM FROM VENDOR V-2185,18,weekly
+ACT-0249,2026-11-09 14:24:00,A. Okafor,Sales Ops Analyst,48,Spreadsheet,update commission tracker for rep r-147,25,weekly
+ACT-0250,2026-11-09 16:38:00,G. Tanaka,Finance Analyst,58,Spreadsheet,reconcile payment processor payouts vs bank deposits batch 7041,30,daily
+ACT-0251,2026-11-09 16:58:00,F. Kowalski,Support Lead,54,Ticket,Tag and assign inbound ticket #42980 to queue,4,daily
+ACT-0252,2026-11-09 17:21:00,N. Fischer,Operations Manager,70,Spreadsheet,INVENTORY COUNT VS POS VARIANCE CHECK STORE S-08,23,daily
+ACT-0253,2026-11-09 17:25:00,G. Tanaka,Finance Analyst,58,Email,invoice  #41947 payment status follow-up,8,daily
+ACT-0254,2026-11-10 08:07:00,F. Kowalski,Support Lead,54,Ticket,Bulk-close stale tickets batch 18,44,weekly
+ACT-0255,2026-11-10 08:48:00,N. Fischer,Operations Manager,70,Email,weekly kpi summary to leadership 2026-11-08,52,weekly
+ACT-0256,2026-11-10 08:49:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #42292,6,daily
+ACT-0257,2026-11-10 09:13:00,J. Petrov,Customer Success Manager,64,Email,renewal reminder to account acct-1521,13,daily
+ACT-0258,2026-11-10 09:23:00,L. Brandt,Marketing Coordinator,42,Spreadsheet,Paste ad spend into marketing budget tracker 2026-11-12,44,weekly
+ACT-0259,2026-11-10 09:24:00,H. Mbeki,Staff Accountant,52,Email,Request missing tax form from vendor V-2178,13,weekly
+ACT-0260,2026-11-10 09:28:00,J. Petrov,Customer Success Manager,64,Email,send onboarding checklist to new customer acct-6557,15,daily
+ACT-0261,2026-11-10 09:40:00,K. Sharma,Customer Success Manager,64,Email,Fwd: Renewal reminder to account ACCT-5736,13,daily
+ACT-0262,2026-11-10 09:58:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #42850,7,daily
+ACT-0263,2026-11-10 10:11:00,F. Kowalski,Support Lead,54,Ticket,tag and assign inbound ticket #48125 to queue,6,daily
+ACT-0264,2026-11-10 11:47:00,H. Mbeki,Staff Accountant,52,Spreadsheet,Inventory count vs POS variance check store S-04,19,daily
+ACT-0265,2026-11-10 12:03:00,J. Petrov,Customer Success Manager,64,Email,Renewal reminder to account ACCT-3325,11,daily
+ACT-0266,2026-11-10 12:34:00,K. Sharma,Customer Success Manager,64,Calendar,Schedule QBR with account ACCT-8048,12,weekly
+ACT-0267,2026-11-10 12:39:00,G. Tanaka,Finance Analyst,58,Email,Invoice #46419 payment status follow-up,6,daily
+ACT-0268,2026-11-10 12:44:00,E. Haddad,Support Specialist,36,Ticket,Tag and assign inbound ticket #44610 to queue,3,daily
+ACT-0269,2026-11-10 12:51:00,D. Nguyen,Support Specialist,36,Ticket,Password reset request #42844,5,daily
+ACT-0270,2026-11-10 12:56:00,N. Fischer,Operations Manager,70,Calendar,book conference room for all-hands 2026-11-09,30,weekly
+ACT-0271,2026-11-10 13:41:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #45381,5,daily
+ACT-0272,2026-11-10 13:53:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #43647,7,daily
+ACT-0273,2026-11-10 13:55:00,J. Petrov,Customer Success Manager,64,Email,Renewal reminder to account ACCT-5350,14,daily
+ACT-0274,2026-11-10 14:21:00,J. Petrov,Customer Success Manager,64,Calendar,Schedule QBR with account ACCT-3935,14,weekly
+ACT-0275,2026-11-10 14:44:00,M. Oyelaran,Executive Assistant,45,Calendar,Book conference room for all-hands 2026-11-10,19,weekly
+ACT-0276,2026-11-10 14:49:00,F. Kowalski,Support Lead,54,Ticket,Bulk-close stale tickets batch 16,45,weekly
+ACT-0277,2026-11-10 14:55:00,H. Mbeki,Staff Accountant,52,Email,Invoice #43078 payment status follow-up,11,daily
+ACT-0278,2026-11-10 15:04:00,K. Sharma,Customer Success Manager,64,Email,Renewal reminder to account ACCT-6032,11,daily
+ACT-0279,2026-11-10 15:25:00,E. Haddad,Support Specialist,36,Ticket,Tag and assign inbound ticket #44461 to queue,4,daily
+ACT-0280,2026-11-10 15:34:00,B. Lindqvist,Account Executive,74,Email,SEND ONBOARDING CHECKLIST TO NEW CUSTOMER ACCT-1607,12,daily
+ACT-0281,2026-11-10 15:47:00,C. Ramirez,Account Executive,74,Calendar,Coordinate demo slot with prospect P-3761,15,daily
+ACT-0282,2026-11-10 15:49:00,E. Haddad,Support Specialist,36,Ticket,TAG  AND ASSIGN INBOUND TICKET #43981 TO QUEUE,4,daily
+ACT-0283,2026-11-10 15:54:00,G. Tanaka,Finance Analyst,58,Email,Invoice  #46256 payment status follow-up,9,daily
+ACT-0284,2026-11-10 16:02:00,J. Petrov,Customer Success Manager,64,Email,re: re: renewal reminder to account acct-3807,8,daily
+ACT-0285,2026-11-10 16:09:00,F. Kowalski,Support Lead,54,Ticket,Refund approval routing ticket #48213,18,daily
+ACT-0286,2026-11-10 16:10:00,H. Mbeki,Staff Accountant,52,Email,Invoice #48979 payment status follow-up,8,daily
+ACT-0287,2026-11-10 16:18:00,E. Haddad,Support Specialist,36,Ticket,Tag and assign inbound ticket #42755 to queue,4,daily
+ACT-0288,2026-11-10 16:36:00,L. Brandt,Marketing Coordinator,42,Spreadsheet,Paste ad spend into marketing budget tracker 2026-11-03,36,weekly
+ACT-0289,2026-11-10 16:45:00,G. Tanaka,Finance Analyst,58,Email,Summarize competitor launch for sales team,104,ad_hoc
+ACT-0290,2026-11-10 16:52:00,H. Mbeki,Staff Accountant,52,Spreadsheet,reconcile payment processor payouts vs bank deposits batch 7041,29,daily
+ACT-0291,2026-11-10 16:58:00,G. Tanaka,Finance Analyst,58,Email,re: invoice #44081 payment status follow-up,9,daily
+ACT-0292,2026-11-10 17:02:00,E. Haddad,Support Specialist,36,Ticket,TAG AND ASSIGN INBOUND TICKET #46402 TO QUEUE,5,daily
+ACT-0293,2026-11-10 17:48:00,A. Okafor,Sales Ops Analyst,48,Spreadsheet,Copy  CRM export into weekly pipeline sheet (wk 45),83,weekly
+ACT-0294,2026-11-11 08:02:00,G. Tanaka,Finance Analyst,58,Spreadsheet,update commission tracker for rep r-140,31,weekly
+ACT-0295,2026-11-11 08:11:00,F. Kowalski,Support Lead,54,Calendar,Plan offsite agenda,79,ad_hoc
+ACT-0296,2026-11-11 08:41:00,G. Tanaka,Finance Analyst,58,Spreadsheet,Reconcile payment processor payouts vs bank deposits batch 7038,40,daily
+ACT-0297,2026-11-11 09:00:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #46677,9,daily
+ACT-0298,2026-11-11 09:05:00,C. Ramirez,Account Executive,74,Spreadsheet,Headcount plan draft for next fiscal year,69,ad_hoc
+ACT-0299,2026-11-11 09:56:00,L. Brandt,Marketing Coordinator,42,Spreadsheet,paste ad spend into marketing budget tracker 2026-11-06,33,weekly
+ACT-0300,2026-11-11 10:05:00,D. Nguyen,Support Specialist,36,Ticket,Password  reset request #45438,8,daily
+ACT-0301,2026-11-11 10:15:00,J. Petrov,Customer Success Manager,64,Calendar,Schedule QBR with account ACCT-7192,13,weekly
+ACT-0302,2026-11-11 10:41:00,D. Nguyen,Support Specialist,36,Ticket,TAG AND ASSIGN INBOUND TICKET #46296 TO QUEUE,3,daily
+ACT-0303,2026-11-11 10:44:00,H. Mbeki,Staff Accountant,52,Spreadsheet,reconcile  payment processor payouts vs bank deposits batch 7094,37,daily
+ACT-0304,2026-11-11 10:45:00,H. Mbeki,Staff Accountant,52,Email,Invoice #43463 payment status follow-up,8,daily
+ACT-0305,2026-11-11 11:32:00,N. Fischer,Operations Manager,70,Spreadsheet,Inventory count vs POS variance check store S-04,20,daily
+ACT-0306,2026-11-11 11:38:00,D. Nguyen,Support Specialist,36,Ticket,Investigate checkout outage root cause,57,ad_hoc
+ACT-0307,2026-11-11 12:23:00,D. Nguyen,Support Specialist,36,Ticket,Password reset request #46709,5,daily
+ACT-0308,2026-11-11 12:35:00,G. Tanaka,Finance Analyst,58,Spreadsheet,Reconcile payment processor payouts vs bank deposits batch 7008,43,daily
+ACT-0309,2026-11-11 12:36:00,A. Okafor,Sales Ops Analyst,48,Spreadsheet,Copy CRM export into weekly pipeline sheet (wk 46),64,weekly
+ACT-0310,2026-11-11 13:23:00,F. Kowalski,Support Lead,54,Ticket,REFUND APPROVAL ROUTING TICKET #44822,18,daily
+ACT-0311,2026-11-11 13:38:00,H. Mbeki,Staff Accountant,52,Spreadsheet,Reconcile payment processor payouts vs bank deposits batch 7072,32,daily
+ACT-0312,2026-11-11 13:55:00,F. Kowalski,Support Lead,54,Ticket,Refund approval routing ticket #46043,13,daily
+ACT-0313,2026-11-11 14:12:00,D. Nguyen,Support Specialist,36,Ticket,Tag and assign inbound ticket #41309 to queue,6,daily
+ACT-0314,2026-11-11 14:39:00,H. Mbeki,Staff Accountant,52,Email,Request missing tax form from vendor V-2143,11,weekly
+ACT-0315,2026-11-11 14:43:00,J. Petrov,Customer Success Manager,64,Calendar,Schedule QBR with account ACCT-6614,19,weekly
+ACT-0316,2026-11-11 14:46:00,J. Petrov,Customer Success Manager,64,Calendar,schedule qbr with account acct-5167,14,weekly
+ACT-0317,2026-11-11 15:11:00,N. Fischer,Operations Manager,70,Email,weekly kpi summary to leadership 2026-11-09,51,weekly
+ACT-0318,2026-11-11 15:16:00,E. Haddad,Support Specialist,36,Spreadsheet,Sanity-check tax nexus worksheet,84,ad_hoc
+ACT-0319,2026-11-11 16:20:00,B. Lindqvist,Account Executive,74,Calendar,COORDINATE DEMO SLOT WITH PROSPECT P-3898,10,daily
+ACT-0320,2026-11-11 16:26:00,H. Mbeki,Staff Accountant,52,Email,Invoice  #42464 payment status follow-up,7,daily
+ACT-0321,2026-11-11 16:43:00,B. Lindqvist,Account Executive,74,Spreadsheet,One-time cleanup of legacy SKU list,56,ad_hoc
+ACT-0322,2026-11-11 16:47:00,H. Mbeki,Staff Accountant,52,Spreadsheet,Inventory count vs POS variance check store S-03,16,daily
+ACT-0323,2026-11-11 17:10:00,G. Tanaka,Finance Analyst,58,Ticket,Refund approval routing ticket #45839,11,daily
+ACT-0324,2026-11-11 17:23:00,M. Oyelaran,Executive Assistant,45,Calendar,Book conference room for all-hands 2026-11-02,30,weekly
+ACT-0325,2026-11-11 17:26:00,A. Okafor,Sales Ops Analyst,48,Spreadsheet,Copy CRM export into weekly pipeline sheet (wk 46),53,weekly
+ACT-0326,2026-11-11 17:32:00,J. Petrov,Customer Success Manager,64,Email,renewal reminder to account acct-9591,14,daily
+ACT-0327,2026-11-11 17:33:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #41385,7,daily
+ACT-0328,2026-11-11 17:47:00,H. Mbeki,Staff Accountant,52,Email,Invoice #42220 payment status follow-up,6,daily
+ACT-0329,2026-11-12 08:16:00,D. Nguyen,Support Specialist,36,Ticket,PASSWORD RESET REQUEST #47683,8,daily
+ACT-0330,2026-11-12 08:31:00,J. Petrov,Customer Success Manager,64,Email,Intro note to new legal counsel,94,ad_hoc
+ACT-0331,2026-11-12 09:30:00,H. Mbeki,Staff Accountant,52,Email,Invoice #43178 payment status follow-up,7,daily
+ACT-0332,2026-11-12 09:48:00,F. Kowalski,Support Lead,54,Ticket,Tag and assign inbound ticket #44937 to queue,5,daily
+ACT-0333,2026-11-12 09:53:00,B. Lindqvist,Account Executive,74,Spreadsheet,Ad hoc cohort analysis for investor update,50,ad_hoc
+ACT-0334,2026-11-12 10:05:00,C. Ramirez,Account Executive,74,Calendar,Coordinate demo slot with prospect P-3729,15,daily
+ACT-0335,2026-11-12 10:16:00,A. Okafor,Sales Ops Analyst,48,Email,RE: Weekly KPI summary to leadership 2026-11-10,46,weekly
+ACT-0336,2026-11-12 10:18:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #43682,8,daily
+ACT-0337,2026-11-12 10:23:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #42235,8,daily
+ACT-0338,2026-11-12 10:29:00,G. Tanaka,Finance Analyst,58,Spreadsheet,Update commission tracker for rep R-142,40,weekly
+ACT-0339,2026-11-12 10:45:00,B. Lindqvist,Account Executive,74,Calendar,Coordinate demo slot with prospect P-3559,13,daily
+ACT-0340,2026-11-12 11:18:00,F. Kowalski,Support Lead,54,Ticket,Refund approval routing ticket #45082,14,daily
+ACT-0341,2026-11-12 11:45:00,M. Oyelaran,Executive Assistant,45,Calendar,book conference room for all-hands 2026-11-08,29,weekly
+ACT-0342,2026-11-12 12:01:00,H. Mbeki,Staff Accountant,52,Spreadsheet,Reconcile payment processor payouts vs bank deposits batch 7030,41,daily
+ACT-0343,2026-11-12 12:15:00,K. Sharma,Customer Success Manager,64,Email,Send  onboarding checklist to new customer ACCT-2636,18,daily
+ACT-0344,2026-11-12 12:28:00,A. Okafor,Sales Ops Analyst,48,Spreadsheet,Update commission tracker for rep R-143,30,weekly
+ACT-0345,2026-11-12 12:34:00,B. Lindqvist,Account Executive,74,Calendar,Coordinate demo slot with prospect P-3551,11,daily
+ACT-0346,2026-11-12 13:03:00,D. Nguyen,Support Specialist,36,Ticket,TAG AND ASSIGN INBOUND TICKET #47966 TO QUEUE,4,daily
+ACT-0347,2026-11-12 13:25:00,E. Haddad,Support Specialist,36,Ticket,TAG AND ASSIGN INBOUND TICKET #48719 TO QUEUE,5,daily
+ACT-0348,2026-11-12 13:35:00,G. Tanaka,Finance Analyst,58,Spreadsheet,Rebuild month-end accrual schedule 2026-10 v4,140,monthly
+ACT-0349,2026-11-12 13:57:00,F. Kowalski,Support Lead,54,Ticket,Refund approval routing ticket #43417,16,daily
+ACT-0350,2026-11-12 14:00:00,E. Haddad,Support Specialist,36,Ticket,Password  reset request #45146,8,daily
+ACT-0351,2026-11-12 14:16:00,N. Fischer,Operations Manager,70,Email,Weekly KPI summary to leadership 2026-11-12,43,weekly
+ACT-0352,2026-11-12 14:24:00,C. Ramirez,Account Executive,74,Email,Re: Send onboarding checklist to new customer ACCT-8813,19,daily
+ACT-0353,2026-11-12 14:37:00,M. Oyelaran,Executive Assistant,45,Calendar,Book conference room for all-hands 2026-11-04,19,weekly
+ACT-0354,2026-11-12 14:38:00,A. Okafor,Sales Ops Analyst,48,Email,Weekly KPI summary to leadership 2026-11-06,60,weekly
+ACT-0355,2026-11-12 14:57:00,M. Oyelaran,Executive Assistant,45,Calendar,Reschedule interview loop candidate C-576,18,weekly
+ACT-0356,2026-11-12 15:08:00,G. Tanaka,Finance Analyst,58,Ticket,Refund approval routing ticket #45408,10,daily
+ACT-0357,2026-11-12 15:52:00,M. Oyelaran,Executive Assistant,45,Calendar,Reschedule interview loop candidate C-520,25,weekly
+ACT-0358,2026-11-12 16:04:00,K. Sharma,Customer Success Manager,64,Calendar,Schedule QBR with account ACCT-5286,18,weekly
+ACT-0359,2026-11-12 16:20:00,D. Nguyen,Support Specialist,36,Ticket,Password  reset request #48498,7,daily
+ACT-0360,2026-11-12 16:38:00,E. Haddad,Support Specialist,36,Ticket,Escalate shipping delay ticket #42256 to carrier,16,daily
+ACT-0361,2026-11-12 17:05:00,K. Sharma,Customer Success Manager,64,Email,Fwd: Renewal reminder to account ACCT-3024,14,daily
+ACT-0362,2026-11-12 17:06:00,K. Sharma,Customer Success Manager,64,Email,fwd: send onboarding checklist to new customer acct-5372,19,daily
+ACT-0363,2026-11-12 17:09:00,M. Oyelaran,Executive Assistant,45,Calendar,Reschedule interview loop candidate C-540,15,weekly
+ACT-0364,2026-11-12 17:22:00,A. Okafor,Sales Ops Analyst,48,Calendar,Set up vendor demo day,93,ad_hoc
+ACT-0365,2026-11-12 17:28:00,A. Okafor,Sales Ops Analyst,48,Spreadsheet,Update commission tracker for rep R-102,28,weekly
+ACT-0366,2026-11-12 17:30:00,H. Mbeki,Staff Accountant,52,Email,Fwd: Invoice #46871 payment status follow-up,7,daily
+ACT-0367,2026-11-12 17:33:00,E. Haddad,Support Specialist,36,Ticket,Tag and assign inbound ticket #43515 to queue,6,daily
+ACT-0368,2026-11-13 08:15:00,A. Okafor,Sales Ops Analyst,48,Spreadsheet,Update commission tracker for rep R-106,23,weekly
+ACT-0369,2026-11-13 08:18:00,A. Okafor,Sales Ops Analyst,48,Spreadsheet,copy crm export into weekly pipeline sheet (wk 46),78,weekly
+ACT-0370,2026-11-13 08:33:00,N. Fischer,Operations Manager,70,Email,RE: Weekly KPI summary to leadership 2026-11-13,60,weekly
+ACT-0371,2026-11-13 08:43:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #47909,6,daily
+ACT-0372,2026-11-13 08:52:00,J. Petrov,Customer Success Manager,64,Calendar,Schedule QBR with account ACCT-2184,20,weekly
+ACT-0373,2026-11-13 08:59:00,G. Tanaka,Finance Analyst,58,Spreadsheet,Reconcile payment processor payouts vs bank deposits batch 7044,36,daily
+ACT-0374,2026-11-13 09:27:00,C. Ramirez,Account Executive,74,Calendar,coordinate demo slot with prospect p-3191,9,daily
+ACT-0375,2026-11-13 09:39:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #45510,5,daily
+ACT-0376,2026-11-13 10:07:00,G. Tanaka,Finance Analyst,58,Email,Invoice #45705 payment status follow-up,11,daily
+ACT-0377,2026-11-13 10:35:00,H. Mbeki,Staff Accountant,52,Spreadsheet,inventory count vs pos variance check store s-06,23,daily
+ACT-0378,2026-11-13 10:47:00,M. Oyelaran,Executive Assistant,45,Calendar,Book conference room for all-hands 2026-11-11,27,weekly
+ACT-0379,2026-11-13 10:59:00,E. Haddad,Support Specialist,36,Ticket,Password reset request #45001,6,daily
+ACT-0380,2026-11-13 11:16:00,M. Oyelaran,Executive Assistant,45,Calendar,Reschedule interview loop candidate C-516,18,weekly
+ACT-0381,2026-11-13 11:19:00,K. Sharma,Customer Success Manager,64,Email,Re: Send onboarding checklist to new customer ACCT-2984,20,daily
+ACT-0382,2026-11-13 11:40:00,H. Mbeki,Staff Accountant,52,Email,RE: RE: REQUEST MISSING TAX FORM FROM VENDOR V-2076,10,weekly
+ACT-0383,2026-11-13 11:42:00,F. Kowalski,Support Lead,54,Ticket,Tag and assign inbound ticket #45820 to queue,3,daily
+ACT-0384,2026-11-13 11:47:00,B. Lindqvist,Account Executive,74,Calendar,coordinate demo slot with prospect p-3137,13,daily
+ACT-0385,2026-11-13 13:03:00,C. Ramirez,Account Executive,74,Email,Re: Re: Send onboarding checklist to new customer ACCT-2974,15,daily
+ACT-0386,2026-11-13 14:07:00,H. Mbeki,Staff Accountant,52,Spreadsheet,Reconcile payment processor payouts vs bank deposits batch 7067,35,daily
+ACT-0387,2026-11-13 14:09:00,F. Kowalski,Support Lead,54,Ticket,TAG AND ASSIGN INBOUND TICKET #47321 TO QUEUE,3,daily
+ACT-0388,2026-11-13 14:16:00,A. Okafor,Sales Ops Analyst,48,Spreadsheet,Copy CRM export into weekly pipeline sheet (wk 45),67,weekly
+ACT-0389,2026-11-13 14:29:00,B. Lindqvist,Account Executive,74,Ticket,Unusual chargeback dispute research,88,ad_hoc
+ACT-0390,2026-11-13 14:39:00,C. Ramirez,Account Executive,74,Calendar,Coordinate demo slot with prospect P-3674,14,daily
+ACT-0391,2026-11-13 15:02:00,D. Nguyen,Support Specialist,36,Ticket,PASSWORD RESET REQUEST #42529,9,daily
+ACT-0392,2026-11-13 15:03:00,D. Nguyen,Support Specialist,36,Ticket,Escalate shipping delay ticket #42251 to carrier,16,daily
+ACT-0393,2026-11-13 15:11:00,M. Oyelaran,Executive Assistant,45,Calendar,Reschedule interview loop candidate C-588,24,weekly
+ACT-0394,2026-11-13 15:51:00,K. Sharma,Customer Success Manager,64,Email,Re: Re: Renewal reminder to account ACCT-1454,14,daily
+ACT-0395,2026-11-13 16:33:00,H. Mbeki,Staff Accountant,52,Spreadsheet,INVENTORY COUNT VS POS VARIANCE CHECK STORE S-11,18,daily
+ACT-0396,2026-11-13 16:36:00,N. Fischer,Operations Manager,70,Spreadsheet,Inventory count vs POS variance check store S-01,19,daily
+ACT-0397,2026-11-13 16:39:00,G. Tanaka,Finance Analyst,58,Email,INVOICE #48760 PAYMENT STATUS FOLLOW-UP,12,daily
+ACT-0398,2026-11-13 16:53:00,H. Mbeki,Staff Accountant,52,Email,Re: Request missing tax form from vendor V-2794,12,weekly
+ACT-0399,2026-11-13 17:39:00,N. Fischer,Operations Manager,70,Spreadsheet,inventory count vs pos variance check store s-06,16,daily
+ACT-0400,2026-11-13 17:56:00,K. Sharma,Customer Success Manager,64,Email,RE: Renewal reminder to account ACCT-4150,10,daily
