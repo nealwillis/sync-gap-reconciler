@@ -2,7 +2,7 @@
 
 When two systems that should agree don't (a POS and its accounting ledger, or a team's calendar and its actual workload), finding out *why* usually means a warehouse, a BI seat, or a weekend in spreadsheets. Sync Gap Reconciler runs the whole audit as real SQL inside your browser tab: it classifies every mismatch by root cause, prices the gap in dollars, and lets you read and edit the exact query behind every number, with no backend, no API keys and no data leaving your machine.
 
-**Live demo: https://sync-gap-reconciler.vercel.app**
+**Live demo:** https://sync-gap-reconciler.vercel.app (Vercel) · https://nealwillis.github.io/sync-gap-reconciler/ (GitHub Pages)
 
 ![Sync Gap Reconciler showing the POS vs. ledger audit: $431,291 gross discrepancy across 198 mismatched transactions, broken down by root cause](docs/screenshot.png)
 
@@ -77,6 +77,7 @@ The trade-off is a one-time download of the DuckDB WebAssembly binary (about 8 M
 | `src/components/` | KPI cards, SVG chart, table, diff drawer, SQL panel, upload dialog |
 | `scripts/generate-data.mjs` | Seeded generator for the sample CSVs |
 | `scripts/verify.mjs` | Headless end-to-end test and screenshot capture |
+| `scripts/deploy-pages.mjs` | Publishes `dist/` to the `gh-pages` branch |
 
 Stack: Vite, React, TypeScript, Tailwind CSS, `@duckdb/duckdb-wasm`. Fonts are bundled, so the app makes no third-party requests.
 
@@ -114,7 +115,9 @@ npm run generate:data
 `vite.config.ts` sets `base: './'`, so every asset URL in `dist/` is relative. The same build works at a domain root and under a sub-path with no configuration change.
 
 - **Vercel:** `vercel deploy --prod`. `vercel.json` pins the Vite preset and `dist/` output.
-- **GitHub Pages:** run `npm run build` and publish the `dist/` folder (for example with the `actions/upload-pages-artifact` and `actions/deploy-pages` actions). It will serve correctly from `https://<user>.github.io/sync-gap-reconciler/`.
+- **GitHub Pages:** `npm run deploy:pages`. It builds, then force-pushes `dist/` as a single commit to the `gh-pages` branch, which Pages serves from `https://<user>.github.io/sync-gap-reconciler/`. One-time setup: in the repo's Settings → Pages, set the source to the `gh-pages` branch, root folder.
+
+Both hosts serve the identical build; the end-to-end check passes against each.
 
 ## The injected anomalies
 

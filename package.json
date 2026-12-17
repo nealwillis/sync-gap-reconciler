@@ -10,7 +10,8 @@
     "preview": "node node_modules/vite/bin/vite.js preview --port 4319 --strictPort",
     "typecheck": "node node_modules/typescript/bin/tsc --noEmit",
     "generate:data": "node scripts/generate-data.mjs",
-    "verify": "node scripts/verify.mjs"
+    "verify": "node scripts/verify.mjs",
+    "deploy:pages": "node scripts/deploy-pages.mjs"
   },
   "dependencies": {
     "@duckdb/duckdb-wasm": "^1.33.1-dev57.0",
